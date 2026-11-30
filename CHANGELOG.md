@@ -2,7 +2,7 @@
 
 All notable changes to this project will be documented in this file.
 
-## [1.2.7] - Unreleased
+## [1.2.7] - 2026-11-30
 [1.2.7]: https://github.com/Smile-SA/magento2-module-product-label/compare/1.2.6...1.2.7
 
 - Supported platforms: Magento 2.4.4 and 2.4.5 only, PHP 8.1
